@@ -1,0 +1,5 @@
+git remote add others-fork https://github.com/Mat0u5/PastLife/tree/b1.2
+git fetch others-fork
+
+git checkout test
+git merge others-fork/test
